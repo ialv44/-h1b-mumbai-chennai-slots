@@ -1,15 +1,26 @@
 {
-  "updatedAt": "2026-11-22T17:45:25-08:00",
+  "updatedAt": "2026-12-03T23:45:06-08:00",
   "slots": [
+    {
+      "city": "Mumbai",
+      "type": "biometrics",
+      "visa": "H-1B",
+      "availabilityDate": "2026-12-18",
+      "count": null,
+      "source": "VisaGrader",
+      "sourceUrl": "https://visagrader.com/us-visa-time-slots-availability/india-ind/mumbai-P139/h1b-visa-H1B",
+      "reportedAt": "2026-12-04T06:37:00Z",
+      "notes": "Parsed from VisaGrader HTML table"
+    },
     {
       "city": "Mumbai",
       "type": "interview",
       "visa": "H-1B",
-      "availabilityDate": "2026-12-01",
-      "count": 2,
+      "availabilityDate": "2026-12-19",
+      "count": null,
       "source": "VisaGrader",
       "sourceUrl": "https://visagrader.com/us-visa-time-slots-availability/india-ind/mumbai-P139/h1b-visa-H1B",
-      "reportedAt": "2026-12-08T04:34:00Z",
+      "reportedAt": "2026-12-04T06:38:00Z",
       "notes": "Parsed from VisaGrader HTML table"
     }
   ],
@@ -18,7 +29,7 @@
       "name": "VisaGrader India",
       "url": "https://visagrader.com/us-visa-time-slots-availability/india-ind",
       "status": "ok",
-      "detail": "Parsed 1 Mumbai/Chennai H-1B biometrics/interview row(s)"
+      "detail": "Parsed 2 Mumbai/Chennai H-1B biometrics/interview row(s)"
     },
     {
       "name": "VisaGrader Chennai H-1B",
@@ -30,7 +41,7 @@
       "name": "VisaGrader Mumbai H-1B",
       "url": "https://visagrader.com/us-visa-time-slots-availability/india-ind/mumbai-P139/h1b-visa-H1B",
       "status": "ok",
-      "detail": "Parsed 1 Mumbai/Chennai H-1B biometrics/interview row(s)"
+      "detail": "Parsed 2 Mumbai/Chennai H-1B biometrics/interview row(s)"
     },
     {
       "name": "WaitDelta Mumbai H-1B",
